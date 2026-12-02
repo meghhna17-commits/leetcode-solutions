@@ -46,6 +46,7 @@
 | [0074-search-a-2d-matrix](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0079-word-search/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
@@ -95,6 +96,7 @@
 | [0008-string-to-integer-atoi](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0013-roman-to-integer](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0022-generate-parentheses](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
+| [0079-word-search](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0242-valid-anagram](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
@@ -225,6 +227,7 @@
 | [0054-spiral-matrix](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0079-word-search](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0079-word-search/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Quicksort
@@ -277,7 +280,12 @@
 | [0039-combination-sum](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0216-combination-sum-iii/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0079-word-search/) | Medium |
 <!---LeetCode Topics End-->
