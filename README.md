@@ -72,6 +72,7 @@
 | [0875-koko-eating-bananas](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1331-rank-transform-of-an-array](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1901-find-a-peak-element-ii/) | Medium |
@@ -136,6 +137,7 @@
 | [0242-valid-anagram](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1331-rank-transform-of-an-array](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -148,6 +150,7 @@
 | [0229-majority-element-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [1331-rank-transform-of-an-array](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
