@@ -323,4 +323,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1291-sequential-digits](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1291-sequential-digits/) | Medium |
 <!---LeetCode Topics End-->
