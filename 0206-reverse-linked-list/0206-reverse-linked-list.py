@@ -5,17 +5,15 @@
 #         self.next = next
 class Solution(object):
     def reverseList(self, head):
-        cur=head
-        prev=None
-        nxt=None
-        while cur is not None:
-            nxt=cur.next
-            cur.next=prev
-            prev=cur
-            cur=nxt
+        prev = None
+        curr = head
+
+        while curr:
+            nxt = curr.next
+            curr.next = prev
+
+            prev = curr
+            curr = nxt
+
         return prev
-        """
-        :type head: Optional[ListNode]
-        :rtype: Optional[ListNode]
-        """
         
