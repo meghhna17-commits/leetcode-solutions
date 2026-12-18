@@ -24,6 +24,7 @@
 | [0050-powx-n](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0069-sqrtx](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
+| [0231-power-of-two](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
@@ -178,6 +179,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0050-powx-n](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
+| [0231-power-of-two](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1922-count-good-numbers](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/1922-count-good-numbers/) | Medium |
@@ -213,6 +215,7 @@
 | ------- | ------- |
 | [0078-subsets](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0231-power-of-two](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
