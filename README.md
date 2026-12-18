@@ -215,6 +215,7 @@
 | ------- | ------- |
 | [0078-subsets](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0191-number-of-1-bits](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Union-Find
@@ -231,6 +232,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0191-number-of-1-bits](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0493-reverse-pairs](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Counting
