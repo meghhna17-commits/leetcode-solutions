@@ -218,6 +218,7 @@
 | [0191-number-of-1-bits](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/meghhna17-commits/leetcode-solutions/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
